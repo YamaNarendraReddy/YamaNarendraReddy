@@ -20,8 +20,8 @@
 - Boots across **Raspberry Pi 3/4/5/Zero 2 W**, **UEFI (`systemd-boot` `BOOTAA64.EFI`)**, and **U-Boot SBCs** without X11/Wayland/systemd overhead.
 - Includes **`korad`** (zero-dependency C++17 HTTP/SSE/WebSocket desktop on port 80), web terminal (`ttyd`), `gpiod` hardware GPIO control, USB tethering (`usb0`), Wi-Fi (`wpa_supplicant`), and `kora-install-ros2` for ROS 2 Jazzy.
 
-### 2. [Kore-IDS](https://github.com/YamaNarendraReddy/kore-ids) — Baremetal-First Cyber-Physical IDS & STO Guard *(Apache-2.0)*
-> **Single-Header Drop-In SDK:** `#include <kore-ids.h>` for **C11 · C++20 · ESP-IDF · Arduino IDE · PlatformIO**
+### 2. [Core-IDS](https://github.com/YamaNarendraReddy/core-ids) — Baremetal-First Cyber-Physical IDS & STO Guard *(Apache-2.0)*
+> **Single-Header Drop-In SDK:** `#include <core-ids.h>` for **C11 · C++20 · ESP-IDF · Arduino IDE · PlatformIO**
 
 - Zero-heap, deterministic **Intrusion Detection & Active Safe-Stop (`STO`)** engine engineered for **ESP32 / ESP32-S3**, **no-OS RPi3 AArch64 (`BCM2837` MMIO)**, Linux edge gateways (KoraOS / RPi / Jetson), and **ROS 2 Jazzy**.
 - Detects **17 attack & fault classes** across 4 tiers: COBS/CRC-32/HMAC-SHA256 & AEAD v2 wire auth + anti-replay, CAN/TWAI E2E guard, 2-DOF **Kalman innovation $\chi^2$**, two-sided **CUSUM drift**, DDS GID pinning, and hardware STO readback fault latching.
