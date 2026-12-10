@@ -4,26 +4,29 @@
 *B.Tech CSE (IoT), Expected 04/2027 · Building toward Systems & Robotics Engineering Roles in Japan (JLPT Track)*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yamanarendrareddy.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white)](https://yamanarendrareddy.github.io)
-[![KoraOS Live Image](https://img.shields.io/badge/KoraOS-Download_Image-10b981?style=flat-square&logo=linux&logoColor=white)](https://yamanarendrareddy.github.io/KoraOS)
+[![IndraOS-Light Image](https://img.shields.io/badge/IndraOS--Light-Download_Image-10b981?style=flat-square&logo=linux&logoColor=white)](https://yamanarendrareddy.github.io/IndraOS-Light)
 [![Upwork](https://img.shields.io/badge/Upwork-Freelancer-14a800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0128349d60b91cf315)
 
 > *"Software is great, but software that moves the physical world is better."*
+
+> [!TIP]
+> **No monitor or keyboard required.** IndraOS-Light boots fully headless: connect power and network, then open **`http://indra.local`** (or the board's IP address) from your **laptop or phone** and use the full **Maya** desktop in your browser. No HDMI display, USB keyboard, or mouse is needed on the board.
 
 ---
 
 ## 🏆 Flagship Embedded & Systems Projects
 
-### 1. [KoraOS](https://github.com/YamaNarendraReddy/KoraOS) — Minimal Headless `aarch64` Linux OS *(GPL-2.0-only)*
-> **Download & Docs:** [yamanarendrareddy.github.io/KoraOS](https://yamanarendrareddy.github.io/KoraOS)
+### 1. [IndraOS-Light](https://github.com/YamaNarendraReddy/IndraOS-Light) — Minimal Headless `aarch64` Linux OS *(GPL-2.0-only)*
+> **Download & Docs:** [yamanarendrareddy.github.io/IndraOS-Light](https://yamanarendrareddy.github.io/IndraOS-Light)
 
 - Reproducible from-scratch 64-bit ARM OS built around **Mainline Linux 6.18 LTS** + **Ubuntu 24.04 (`noble`) arm64 glibc** + **BusyBox `init`**.
 - Boots across **Raspberry Pi 3/4/5/Zero 2 W**, **UEFI (`systemd-boot` `BOOTAA64.EFI`)**, and **U-Boot SBCs** without X11/Wayland/systemd overhead.
-- Includes **`korad`** (zero-dependency C++17 HTTP/SSE/WebSocket desktop on port 80), web terminal (`ttyd`), `gpiod` hardware GPIO control, USB tethering (`usb0`), Wi-Fi (`wpa_supplicant`), and `kora-install-ros2` for ROS 2 Jazzy.
+- Includes **`indrad`** (zero-dependency C++17 HTTP/SSE/WebSocket desktop on port 80), web terminal (`ttyd`), `gpiod` hardware GPIO control, USB tethering (`usb0`), Wi-Fi (`wpa_supplicant`), and `indra-install-ros2` for ROS 2 Jazzy.
 
 ### 2. [Core-IDS](https://github.com/YamaNarendraReddy/core-ids) — Baremetal-First Cyber-Physical IDS & STO Guard *(Apache-2.0)*
 > **Single-Header Drop-In SDK:** `#include <core-ids.h>` for **C11 · C++20 · ESP-IDF · Arduino IDE · PlatformIO**
 
-- Zero-heap, deterministic **Intrusion Detection & Active Safe-Stop (`STO`)** engine engineered for **ESP32 / ESP32-S3**, **no-OS RPi3 AArch64 (`BCM2837` MMIO)**, Linux edge gateways (KoraOS / RPi / Jetson), and **ROS 2 Jazzy**.
+- Zero-heap, deterministic **Intrusion Detection & Active Safe-Stop (`STO`)** engine engineered for **ESP32 / ESP32-S3**, **no-OS RPi3 AArch64 (`BCM2837` MMIO)**, Linux edge gateways (IndraOS-Light / RPi / Jetson), and **ROS 2 Jazzy**.
 - Detects **17 attack & fault classes** across 4 tiers: COBS/CRC-32/HMAC-SHA256 & AEAD v2 wire auth + anti-replay, CAN/TWAI E2E guard, 2-DOF **Kalman innovation $\chi^2$**, two-sided **CUSUM drift**, DDS GID pinning, and hardware STO readback fault latching.
 - **Measured on real `ESP32-D0WDQ6` (`240 MHz`):** `5,792 B` engine state, `0 B` heap leaked, **`~9.7 us` (`2,325–2,343` cycles)** steady-state tick latency, driving hardware motor `STO_EN` (`GPIO 4`) + active intrusion DC buzzer (`GPIO 2` / `D2`).
 
